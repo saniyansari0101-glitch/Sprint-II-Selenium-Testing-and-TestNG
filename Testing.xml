@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+      
+      <class name="com.SauceDemoE_Commerce.E_Commerce.LoginTest"/>
+      <class name="com.SauceDemoE_Commerce.E_Commerce.ProductTest"/>
+      <class name="com.SauceDemoE_Commerce.E_Commerce.CartTest"/>
+      <class name="com.SauceDemoE_Commerce.E_Commerce.CheckoutTest"/>
+      <class name="com.SauceDemoE_Commerce.E_Commerce.LogoutTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
