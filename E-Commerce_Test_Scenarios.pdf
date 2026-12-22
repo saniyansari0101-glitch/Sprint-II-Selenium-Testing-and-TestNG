@@ -1,0 +1,327 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 9 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 3077
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+Q
+q
+1 0 0 1 45.68504 696.9921 cm
+Q
+q
+1 0 0 1 45.68504 678.9921 cm
+q
+.356863 .396078 .45098 rg
+BT 1 0 0 1 0 5 Tm /F1 13 Tf 18 TL 146.4968 0 Td (AUTOMATION TESTING PROJECT) Tj T* -146.4968 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 650.6457 cm
+Q
+q
+1 0 0 1 45.68504 621.6457 cm
+q
+.094118 .192157 .32549 rg
+BT 1 0 0 1 0 6 Tm /F2 23 Tf 29 TL 170.1418 0 Td (Test Scenarios) Tj T* -170.1418 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 591.6457 cm
+q
+.356863 .396078 .45098 rg
+BT 1 0 0 1 0 5 Tm /F1 13 Tf 18 TL 119.7558 0 Td (Scenario matrix for SauceDemo E-Commerce) Tj T* -119.7558 0 Td ET
+Q
+Q
+q
+1 0 0 1 45.68504 540.622 cm
+Q
+q
+1 0 0 1 87.87402 351.622 cm
+q
+.917647 .941176 .968627 rg
+n 0 189 136.063 -189 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 169 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 4 Tm /F2 9 Tf 13 TL (Project) Tj T* ET
+Q
+Q
+q
+1 0 0 1 144.063 169 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (E-Commerce Website Automation Testing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 142 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 4 Tm /F2 9 Tf 13 TL (Application Under Test) Tj T* ET
+Q
+Q
+q
+1 0 0 1 144.063 142 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (SauceDemo \(Swag Labs\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 115 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 4 Tm /F2 9 Tf 13 TL (Prepared by) Tj T* ET
+Q
+Q
+q
+1 0 0 1 144.063 115 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Saniya Ansari) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 88 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 4 Tm /F2 9 Tf 13 TL (College) Tj T* ET
+Q
+Q
+q
+1 0 0 1 144.063 88 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Vartak College) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 61 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 4 Tm /F2 9 Tf 13 TL (Roll Number) Tj T* ET
+Q
+Q
+q
+1 0 0 1 144.063 61 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Not provided) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 34 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 4 Tm /F2 9 Tf 13 TL (Document ID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 144.063 34 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (TS-ECOM-001) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 7 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 4 Tm /F2 9 Tf 13 TL (Technology Stack) Tj T* ET
+Q
+Q
+q
+1 0 0 1 144.063 7 cm
+q
+.12549 .156863 .2 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Java 17, Selenium WebDriver, TestNG, Maven, Eclipse) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.721569 .768627 .823529 RG
+.7 w
+n 0 189 m 419.5276 189 l S
+n 0 0 m 419.5276 0 l S
+n 0 0 m 0 189 l S
+n 419.5276 0 m 419.5276 189 l S
+.796078 .827451 .866667 RG
+.35 w
+n 0 162 m 419.5276 162 l S
+n 0 135 m 419.5276 135 l S
+n 0 108 m 419.5276 108 l S
+n 0 81 m 419.5276 81 l S
+n 0 54 m 419.5276 54 l S
+n 0 27 m 419.5276 27 l S
+n 136.063 0 m 136.063 189 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.68504 294.9291 cm
+Q
+q
+1 0 0 1 45.68504 276.9291 cm
+q
+.356863 .396078 .45098 rg
+BT 1 0 0 1 0 5 Tm /F1 13 Tf 18 TL 155.8633 0 Td (Academic Project Documentation) Tj T* -155.8633 0 Td ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+229 381 265 19 re
+f*
+0.12549 0.156863 0.2 rg
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 232 387 Tm
+(82) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2695
+>>
+stream
+Gatm>8UK2O'#"0De5>JV@L-qF3MdH<m;>"/a%FYtEe-g'7[dP&Z/^<u"]/Ib&LCOir&GMu$Em9+YH"f<0_'pss2+utf/:5@7"A*9Dh-Jp%I5OS=J,P5B)#ClM$o(,i]ds4^a+J(i9TR4'HCSLe8d!_6"!fd8K\&S[LML1*lW)B[N47h_u&9RL?5qZCOomtY3GaifT$jE:cuhna]?=i_`%[M#/l+9!fMuu.SCC\KH1!/mn6MtpeY$p_CC\EYi]LCdYE%NrW2=l,h-cu8e'5YJGP"3]=+c[]4DKmkhlhuinW:,fT+qeNbO./\-@gW;.icaAmc:(@M@7QK;u2T@gB3U2o1d[mlsZ7/`QE%.;-EjR"]\"dgBuaGk!'So+(J#FP!e)cr9jGi.13@L.>JRQ38:Nf_g=gb+J&OT"FG+6^be\4/6Mg['stJ#IIi)TO["crX%WEH[EJ;.MXcI<W6\^s.l30FuBMr1hu8Cfs(Q4r724HTq"5A<qmqb*0"^):tmZELR^@!7p^q(aJDCe69*o3p*@e0#2+$KNoQ4&33=]:IQTfZl#>t#ji-NIH>/i/^pIon.aD>=Wk(;VUZk=Y"j^>f,M3]5!nANN3fc'4iKN0P'*HfUQ85LPbh7f>O,N-#[3s9aj=)TIL.6kk<Zq<[9sgkr!7[qLP^S]<l>!;+(<ZfDF!c61':tnDaU`'iS(;,_gC+aKGiIoUKg2g(P@?`R`F9E.bMn^H%HSrQT>S.]F1=c9AX+k;cQ3[Ja57tOL=ZP__cK1`?^/p51-&f]KBG-,-[fsOQ;!+6&pj'&gj*`0mg\.+57GR%5mOjP%ZJqj%W&Nn(nh0TfP3K%n.%L`eT;?81mX4IFH*C.Iu^BVWgBkFP%@.<CK;20kODMci@!G\8Nh-VH`4\4VbrrOHfmptUVo>W1@^-6f^^lJV&^NtR?A4o%]k*<ljW6jVs)"TpSBeoG`&^Q,iM$/*H`<f(iFl#jf'*K=]EFh4HL/q5f1mi;lE*,!/;-4E!!D^M(liG4:^?Sda7E]+La=k6<#V5!#BQ/R\">QMk<!?.nn_%0C*jFBA/_X*/_Rqg>5+8Es/FGD6sk46U`%bO.TSeXHlpHT.dr1&!UA5,>Z@lar\LrP^8sn#mm1loa">K+%(jl(tQ$F`T,K7n*SR-B^5a0YFc<uRs90?merN"F`GXQWYWKM=I"uk[B1i#&nN,j(Z*[u$b!$Z!O:.hTg=q]KXskJR*3H@VsMCtq?qRYRe-'(C@GgrSh=qn6>C`idSlMh?%fYXemQdF0J2FKJ4t.77^:%%K)]Mi#tsA5n=n!]c>aM(QER9a6)-FcHm=W,2gNs2e&XRFUD`PXBgc5)ec2!ln*9d<<)"3Gker[t02WK(\Q%):dgWR3]dc1jWu41qGie.-B`oYG?hlpoOS^SOabuB0*4?RH<'@&*^UFu811!;9Fg^#!XM^.c;/HO+GUq=GakIP$[G.lD+12Hh);s406%a"'SZL,OGTesuOLN18.gC<J?(`1qg@TZ?]7fp29cjhE9ukbYg'h`qJFST)Z@XXhZ8t8Nc&*;K'i-MjrP-?pa>ANOD^CV3bsj%>l>HkdI52!&.uDZlPnd<FUjL35&TS;LcVX<#d`4^=f+Voqgu$&Hl#>6:&p85Z9loPZ.^D1ZSlK&unnP+3<4L^4QAUtYfUB^%I.eu&^XJk+%._)o<M'1FDOa\,%q!pl)/;4dMA6@+5?^6rqWj'eTG^1;a(hEs'tZ-X<u1e+j):jF.YI5P/01.UcWP`j@QKfU;OTnbG<BbD;qmB[RD^:pau81@4FNDcemON=^Q'5586=IXQN_*<e6%Bb4T%:Aqf6b1oKL&;CPDuudcn6!eK7Gj"4\N[4h:&h]pe4G\Rq5i.[*`06L/MdeP`GLHX0ZT_@)0E`IuP1`UrsJ4Q1WUZfu.,1n-eY2arC7$la?41[BFu_V/%<-,,IY7*uuiCQNB;_;:QVoS`)=]Xk]MI.M42SRsO^el7hDn#s#%/Qtl@@Y<08>[Vsk@l;9RZk=OGn[?A9p;,",XpCO[o/G3MPL6`c22dVd$MS[CAZGZT&uE+!3N2?:5nteBTg>O>!bjFS%@7di+o(!Z?T,<p.J,:]^S`b*804K9]<Kt2Te?hdYh@i(n9=:ZaCa%8n(q-MK>*8,SM!OGY/&c%87D2c-$Fg/*f'1=Q_<_o$-1j+$p!@NdEe2Qr=mMGCD5GlhbOPqBIE\h`h;4q)ks;1[aFhRKI@(lh<jBV4g=-Im\]?u2VS/X>8n@*]/cR)CI8h<EeF:m:(gTdTD<ZgeFeUT7gWXm/Nj/XDnp)tZE]'6[qFhYc_2'<;V,M"RsG,\X(=e(kBSUhTN&D4rWRrDWNHH5"m\'lp('c#)2e(F>h60cP`V.\Y^V'JQgJV<eNE#CoeT.cnoS:Z4^^FcI3t$9^O1e9?=*_kb7%iWi^."TLLe`A$qY18@9+)Tbd0-h#Pdl8>$k@MX=W=uW@cV;VWT?fV?IYE'1=c%Lc2CmQeauoatMRlG`o[^inu^lB1'k7bCKjVHG="@JZE6#3!mY7%b-9cB])F_i/k0*=6l.->Cp'@-+nQJU=)jFPqF5Em$KMJ?H>ceC8FdbW"7X"#qe_%[P#DNLYip*h\eEHhGUI4E_NjAO<^K672k]dVt0%)IKBG3LUEA[:1MNG^ejAIHrP;O&8#m1-,imDU%dJh?X">lrWe2tSFZ~>
+endstream
+endobj
+11 0 obj
+<<
+/F1 6 0 R
+/F2 8 0 R
+>>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000119 00000 n 
+0000000168 00000 n 
+0000000411 00000 n 
+0000003540 00000 n 
+0000003647 00000 n 
+0000003754 00000 n 
+0000003866 00000 n 
+0000004067 00000 n 
+0000006855 00000 n 
+trailer
+<<
+/Size 12
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+6897
+%%EOF
